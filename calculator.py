@@ -1,3 +1,9 @@
+def power(a, b):
+    return a ** b
+def square_root(a):
+    return a ** 0.5
+
+
 def add(a, b):
     return a + b
 
@@ -13,3 +19,7 @@ def divide(a, b):
 # Основная программа
 print("Простой калькулятор")
 print("Доступные операции: +, -, *, /")
+# Обновить основной код
+print("Улучшенный калькулятор")
+print("Доступные операции: +, -, *, /, ^, sqrt")
+bash
